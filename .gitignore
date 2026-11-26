@@ -1,0 +1,6 @@
+lights_out
+*.exe
+*.obj
+*.pdb
+*.ilk
+.vscode/
